@@ -12,5 +12,20 @@
   "assets/gifs/cp5-tamponade/subcostal4.mp4": "bank/CARDIAC/Cardiac - Tamponade - Subx.mp4",
   "assets/gifs/cp5-tamponade/ivc.mp4": "bank/IVC/IVC - plethoric 4.gif",
   "assets/gifs/cp5-tamponade/anterior-right.mp4": "bank/LUNG/Lungs - A-lines2.mp4",
-  "assets/gifs/cp5-tamponade/plaps-right.mp4": "bank/LUNG/Lungs - No Pleural Effusion (1).mp4"
+  "assets/gifs/cp5-tamponade/plaps-right.mp4": "bank/LUNG/Lungs - No Pleural Effusion (1).mp4",
+  "assets/gifs/aki2-cardiorenal/pslax.mp4": "bank/CARDIAC/Cardiac - HF - PSLAx (1).mp4",
+  "assets/gifs/aki2-cardiorenal/psax.mp4": "bank/CARDIAC/Cardiac - HF - PSSAx.mp4",
+  "assets/gifs/aki2-cardiorenal/apical4.mp4": "bank/CARDIAC/Cardiac - HF - A4c.mp4",
+  "assets/gifs/aki2-cardiorenal/subcostal4.mp4": "bank/CARDIAC/Cardiac - HF - Subx.mp4",
+  "assets/gifs/aki2-cardiorenal/anterior-right.mp4": "bank/LUNG/Lungs -  b-lines.mp4",
+  "assets/gifs/aki2-cardiorenal/anterior-left.mp4": "bank/LUNG/Anterior lung - B lines 2.gif",
+  "assets/gifs/aki2-cardiorenal/plaps-right.mp4": "bank/LUNG/PLAPS - B lines and effusion.gif",
+  "assets/gifs/aki2-cardiorenal/ruq-kidney-normal.mp4": "bank/RENAL/Normal Kidney (right, transverse).gif",
+  "assets/gifs/aki2-cardiorenal/luq-kidney-normal.mp4": "bank/RENAL/LUQ+Kidney (normal).gif",
+  "assets/gifs/aki2-cardiorenal/suprapubic-normal.mp4": "bank/ABD/Pelvic - Normal.gif",
+  "assets/gifs/aki2-cardiorenal/ivc.mp4": "bank/IVC/IVC - Plethoric 2.gif",
+  "assets/gifs/hypo3-emphysematous-cholecystitis/pslax.mp4": "bank/CARDIAC/PSLAX - hyperdynamic- hypovolemic.gif",
+  "assets/gifs/hypo3-emphysematous-cholecystitis/apical4.mp4": "bank/CARDIAC/Apical 4 - Hyperdynamic - hypovolemic.gif",
+  "assets/gifs/hypo3-emphysematous-cholecystitis/ruq-emphysematous-gb.mp4": "bank/ABD/Gallbladder - Emphasematous Cholecystitis.mp4",
+  "assets/gifs/hypo3-emphysematous-cholecystitis/ivc.mp4": "bank/IVC/IVC - hypovolemic 1.gif"
 }
