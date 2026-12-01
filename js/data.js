@@ -699,6 +699,54 @@ const DATA = {
               interpretation: "Normal IVC diameter with > 50% collapse on sniff, consistent with euvolemia. Supports a post-renal (obstructive) rather than pre-renal etiology for this AKI." }
           }
         }
+      },
+      {
+        id: "aki2",
+        title: "Rising Creatinine and Weight Gain After Holding Diuretics",
+        teaser: "69F with ischemic cardiomyopathy, creatinine doubled after her diuretic was held and she received IV fluids for presumed dehydration.",
+        hpi: "A 69-year-old woman with ischemic cardiomyopathy with known reduced ejection fraction, hypertension, and type 2 diabetes is sent in by her primary care clinic for a creatinine of 2.6 mg/dL (baseline 1.2). One week ago, routine labs showed a creatinine of 1.6, and her furosemide was held for presumed over-diuresis. Three days ago she went to urgent care for fatigue and poor appetite, was told she looked dehydrated, and received 2 liters of normal saline. Since then she has made noticeably less urine, gained 3 kg, and become short of breath walking across the room. She has been sleeping in a recliner. No vomiting, diarrhea, NSAID use, contrast exposure, or new medications. No dysuria, hematuria, or flank pain.",
+        vitals: { hr: "98", bp: "102/66", rr: "24", spo2: "91% RA", temp: "36.6°C" },
+        exam: "Mildly dyspneic, speaking in full sentences. Jugular venous pressure to the angle of the jaw at 45 degrees with a positive hepatojugular reflux. Bibasilar crackles. Soft S3. Abdomen soft, mildly distended, nontender; no suprapubic fullness. 2+ pitting edema to the knees bilaterally. Extremities warm with normal capillary refill.",
+        labs: [
+          { name: "Creatinine", value: "2.6", unit: "mg/dL (baseline 1.2)", flag: "high" },
+          { name: "BUN", value: "48", unit: "mg/dL", flag: "high" },
+          { name: "Potassium", value: "5.2", unit: "mEq/L", flag: "high" },
+          { name: "BNP", value: "1,840", unit: "pg/mL", flag: "high" },
+          { name: "FENa", value: "0.6", unit: "%", flag: "low" },
+          { name: "Urinalysis", value: "bland, no blood/protein/casts", unit: "", flag: "normal" }
+        ],
+        findings: {
+          cardiac: {
+            pslax: { normal: false, gif: "assets/gifs/aki2-cardiorenal/pslax.mp4", label: "Dilated LV with reduced systolic function",
+              interpretation: "The left ventricle is dilated and its walls move poorly, with little change in cavity size between diastole and systole. This is the heart of a patient with heart failure, not a dehydrated one. Before calling any AKI \"prerenal\" and reaching for fluids, look at the pump: a failing ventricle reframes the question from \"is the tank empty?\" to \"is the kidney congested?\"" },
+            psax: { normal: false, gif: "assets/gifs/aki2-cardiorenal/psax.mp4", label: "Reduced LV contraction in short axis",
+              interpretation: "In short axis, the LV cavity changes little in size through the cardiac cycle, confirming reduced systolic function. Compare with the small, vigorously contracting LV of a truly volume-depleted patient (see Hypotension cases)." },
+            apical4: { normal: false, gif: "assets/gifs/aki2-cardiorenal/apical4.mp4", label: "Dilated, poorly contracting LV",
+              interpretation: "The four-chamber view shows a dilated, poorly contracting left ventricle. Reduced forward flow and high venous back-pressure both lower renal perfusion pressure, which is the core physiology of cardiorenal syndrome. This view is also where you would track recovery of function over time." },
+            subcostal4: { normal: false, gif: "assets/gifs/aki2-cardiorenal/subcostal4.mp4", label: "Reduced function from the subcostal window",
+              interpretation: "The same reduced systolic function is seen from the subcostal window, which is useful when an orthopneic patient cannot lie flat for apical views. Also used to obtain the IVC — see Abdomen tab." }
+          },
+          lung: {
+            anteriorRight: { normal: false, gif: "assets/gifs/aki2-cardiorenal/anterior-right.mp4", label: "Multiple B-lines",
+              interpretation: "Multiple vertical B-lines arise from the pleural line, move with lung sliding, and erase the A-lines. Three or more B-lines in a rib space define an interstitial pattern. In this patient, they are direct evidence that the 2 liters of saline went to her lungs rather than her kidneys." },
+            anteriorLeft: { normal: false, gif: "assets/gifs/aki2-cardiorenal/anterior-left.mp4", label: "Multiple B-lines",
+              interpretation: "The same B-line pattern on the left. Bilateral, diffuse B-lines in a patient with a poorly contracting LV favor cardiogenic pulmonary edema over pneumonia, which is usually focal." },
+            posteriorRight: { normal: false, gif: "assets/gifs/aki2-cardiorenal/plaps-right.mp4", label: "PLAPS point — B-lines and pleural effusion",
+              interpretation: "An anechoic pleural effusion sits above the diaphragm, with B-lines in the adjacent aerated lung. Effusion plus B-lines at the same PLAPS point is a common pattern in decompensated heart failure." },
+            posteriorLeft: { normal: true, gif: "assets/gifs/common/plaps-normal-1.gif", label: "PLAPS point — no effusion",
+              interpretation: "No effusion or consolidation on the left. Heart failure effusions are often right-sided or bilateral; a large, isolated left effusion would prompt a search for another cause." }
+          },
+          abdomen: {
+            ruq: { normal: true, gif: "assets/gifs/aki2-cardiorenal/ruq-kidney-normal.mp4", label: "Normal right kidney, no hydronephrosis",
+              interpretation: "Transverse view of a normal right kidney with no dilation of the collecting system. The first renal question in any AKI is \"is it obstructed?\" — and on this side the answer is no." },
+            luq: { normal: true, gif: "assets/gifs/aki2-cardiorenal/luq-kidney-normal.mp4", label: "Normal left kidney, no hydronephrosis",
+              interpretation: "The left kidney is also normal without hydronephrosis. With neither kidney obstructed, a post-renal cause of this AKI is very unlikely." },
+            suprapubic: { normal: true, gif: "assets/gifs/aki2-cardiorenal/suprapubic-normal.mp4", label: "Normal bladder",
+              interpretation: "The bladder appears normal, without the massive distension of bladder outlet obstruction (compare with Acute Kidney Injury — Case 1). Her low urine output is not urinary retention." },
+            ivc: { normal: false, gif: "assets/gifs/aki2-cardiorenal/ivc.mp4", label: "Plethoric, non-collapsing IVC",
+              interpretation: "The IVC is dilated with minimal respiratory collapse, indicating high right atrial pressure. Putting it together: a poorly contracting LV, bilateral B-lines, a pleural effusion, a plethoric IVC, and no obstruction — this is cardiorenal syndrome, an AKI driven by venous congestion and low forward flow, not volume depletion. The trap: an elevated BUN:creatinine ratio and a FENa below 1% look \"prerenal\" because the kidney senses poor effective perfusion, yet this patient is total-body volume overloaded, and more fluid will worsen both her lungs and her kidneys. Management: stop IV fluids and start an IV loop diuretic. One common approach is an IV dose of about 2–2.5 times her total daily oral furosemide dose; follow your institution's protocol. Check urine output and a spot urine sodium about 2 hours after the dose, and escalate (double the loop dose, then consider adding a thiazide-type diuretic) if the response is poor. A modest creatinine rise during effective decongestion is expected and is not by itself a reason to stop diuresis. Hold nephrotoxins and temporarily hold or reduce potassium-raising agents (MRA, ACE inhibitor/ARB/ARNI) while her potassium is elevated. Follow daily weights, strict intake and output, and a daily BMP. If she becomes hypotensive or shows poor perfusion (cool extremities, rising lactate), think cardiogenic shock and involve cardiology and the ICU. Repeat the IVC and lung views to track decongestion. Advanced: the plethoric IVC is the first step of the VExUS score, which adds hepatic, portal, and intrarenal venous Doppler to grade venous congestion." }
+          }
+        }
       }
     ],
 
@@ -1525,6 +1573,54 @@ const DATA = {
               interpretation: "No free fluid in the pelvis." },
             ivc: { normal: false, gif: "assets/gifs/hypo2-tension-pneumothorax/ivc.gif", label: "Plethoric, non-collapsing IVC — \"full tank, empty pump\"",
               interpretation: "The IVC is dilated and shows minimal respiratory collapse, despite the small, underfilled-appearing heart on cardiac views. This \"full tank but empty pump\" dissociation — a plethoric IVC with small hyperdynamic ventricles — is the signature RUSH exam pattern of obstructive shock, distinguishing it from the flat, collapsing IVC seen in hypovolemic shock (compare with the ruptured ectopic pregnancy case)." }
+          }
+        }
+      },
+      {
+        id: "hypo3",
+        title: "Fever, Confusion, and Hypotension in a Man with Diabetes",
+        teaser: "71M with poorly controlled diabetes, two days of fever and right upper abdominal pain, now confused and hypotensive.",
+        hpi: "A 71-year-old man with poorly controlled type 2 diabetes (last HbA1c 10.8%), hypertension, and peripheral vascular disease is brought in by his daughter for confusion. For two days he has had fevers, chills, nausea, and right upper abdominal pain that he attributed to indigestion. Today he became drowsy and was not making sense on the phone. No cough, dysuria, diarrhea, or recent travel. No prior abdominal surgery.",
+        vitals: { hr: "124", bp: "78/44", rr: "26", spo2: "95% RA", temp: "39.3°C" },
+        exam: "Ill-appearing, oriented to self only. Dry mucous membranes. Tachycardic with a regular rhythm, no murmur. JVP not visible. Lungs clear bilaterally. Right upper quadrant tenderness with voluntary guarding; Murphy's sign is difficult to assess because of his mental status. No costovertebral angle tenderness. Extremities warm with brisk capillary refill despite hypotension.",
+        labs: [
+          { name: "WBC", value: "22.4", unit: "K/µL", flag: "high" },
+          { name: "Lactate", value: "4.8", unit: "mmol/L", flag: "high" },
+          { name: "Total bilirubin", value: "2.3", unit: "mg/dL", flag: "high" },
+          { name: "Glucose", value: "386", unit: "mg/dL", flag: "high" },
+          { name: "Creatinine", value: "1.9", unit: "mg/dL", flag: "high" },
+          { name: "Lipase", value: "38", unit: "U/L", flag: "normal" }
+        ],
+        findings: {
+          cardiac: {
+            pslax: { normal: false, gif: "assets/gifs/hypo3-emphysematous-cholecystitis/pslax.mp4", label: "Hyperdynamic, underfilled LV",
+              interpretation: "The LV is small and contracts vigorously, with the walls nearly meeting in systole. Pump function is not the problem. A hyperdynamic heart in a hypotensive patient means the tank is empty, the pipes are dilated, or both — which is typical of early septic shock, where vasodilation and capillary leak combine with poor intake and fever losses." },
+            psax: { normal: true, gif: "assets/gifs/common/psax-normal.gif", label: "No RV dilation or septal flattening",
+              interpretation: "Round LV cross-section with no septal flattening (no D-sign) and no RV dilation, which argues against a massive PE as an obstructive cause of his shock." },
+            apical4: { normal: false, gif: "assets/gifs/hypo3-emphysematous-cholecystitis/apical4.mp4", label: "Small, vigorously contracting chambers",
+              interpretation: "Both ventricles are small and hyperdynamic. In the RUSH framework, a strong pump sends you to the tank (IVC, free fluid) and the pipes (vasodilation, aorta) to explain the hypotension. It also means septic cardiomyopathy is not a major factor right now, though that can change over the next hours to days." },
+            subcostal4: { normal: true, gif: "assets/gifs/common/subcostal4-normal.gif", label: "No pericardial effusion",
+              interpretation: "No pericardial effusion, so tamponade is not contributing to his shock. Also used to obtain the IVC — see Abdomen tab." }
+          },
+          lung: {
+            anteriorRight: { normal: true, gif: "assets/gifs/common/anterior-lung-normal-1.gif", label: "Lung sliding present, A-lines",
+              interpretation: "Normal lung sliding with A-lines and no B-lines. No pneumothorax, no pulmonary edema, and no anterior lung source for his sepsis." },
+            anteriorLeft: { normal: true, gif: "assets/gifs/common/anterior-lung-normal-3.gif", label: "Lung sliding present, A-lines",
+              interpretation: "Symmetrically normal. A-lines on both sides define a dry lung profile, so he can safely receive fluid. Rescan these zones during resuscitation: new B-lines are an early sign that he is becoming fluid-intolerant." },
+            posteriorRight: { normal: true, gif: "assets/gifs/common/plaps-normal-2.gif", label: "PLAPS point — no effusion",
+              interpretation: "No effusion or consolidation at the right PLAPS point. A right lower lobe pneumonia can mimic right upper quadrant pain, so this is a useful negative." },
+            posteriorLeft: { normal: true, gif: "assets/gifs/common/plaps-normal-1.gif", label: "PLAPS point — no effusion",
+              interpretation: "No effusion or consolidation at the left PLAPS point." }
+          },
+          abdomen: {
+            ruq: { normal: false, gif: "assets/gifs/hypo3-emphysematous-cholecystitis/ruq-emphysematous-gb.mp4", label: "Gas in the gallbladder wall — emphysematous cholecystitis",
+              interpretation: "The gallbladder wall appears as a bright, echogenic line with reverberation and shadowing artifact behind it — the sonographic appearance of gas within the gallbladder wall. This is emphysematous cholecystitis, a severe form of acute cholecystitis caused by gas-forming organisms (such as Clostridium species, E. coli, and Klebsiella). It is seen disproportionately in older men and in patients with diabetes, often with vascular disease, and it carries a much higher risk of gangrene and perforation than typical cholecystitis. Pitfalls: gas in the wall can be mistaken for a porcelain gallbladder, a gallbladder packed with stones (the wall-echo-shadow sign), or overlying bowel gas. CT confirms the diagnosis and looks for perforation or abscess." },
+            luq: { normal: true, gif: "assets/gifs/common/luq-normal.gif", label: "No free fluid, normal spleen",
+              interpretation: "Splenorenal recess is clear, no free fluid." },
+            suprapubic: { normal: true, gif: "assets/gifs/common/suprapubic-normal.gif", label: "No free fluid",
+              interpretation: "No free fluid in the pelvis. Together with the clear upper quadrants, there is no sign of free intraperitoneal fluid to suggest perforation or hemorrhage on this screening exam." },
+            ivc: { normal: false, gif: "assets/gifs/hypo3-emphysematous-cholecystitis/ivc.mp4", label: "Small, collapsing IVC",
+              interpretation: "The IVC is small and collapses nearly completely with respiration, consistent with low right atrial pressure and a patient likely to respond to fluid. Putting it together: a hyperdynamic heart, a flat IVC, dry lungs, no pericardial effusion, and no free fluid, with fever, confusion, and gas in the gallbladder wall — this is septic (distributive) shock from emphysematous cholecystitis. Management: give a 30 mL/kg balanced crystalloid bolus, reassessing the lungs and IVC as you go. Draw blood cultures and give broad-spectrum antibiotics with anaerobic coverage within 1 hour (for example, piperacillin-tazobactam). Start norepinephrine if the MAP stays below 65 despite fluids; starting it through a good peripheral IV is reasonable while central access is arranged. Treat his hyperglycemia. Call surgery emergently: emphysematous cholecystitis needs urgent source control — cholecystectomy, or percutaneous cholecystostomy if he is too unstable for surgery — rather than antibiotics alone." }
           }
         }
       }
