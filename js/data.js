@@ -699,6 +699,54 @@ const DATA = {
               interpretation: "Normal IVC diameter with > 50% collapse on sniff, consistent with euvolemia. Supports a post-renal (obstructive) rather than pre-renal etiology for this AKI." }
           }
         }
+      },
+      {
+        id: "aki3",
+        title: "Itching, Vomiting, and Positional Chest Pain in Advanced CKD",
+        teaser: "61M with CKD stage 4, ten days of nausea and itching, now with sharp chest pain that eases when he leans forward.",
+        hpi: "A 61-year-old man with type 2 diabetes, hypertension, and CKD stage 4 (baseline creatinine 2.8 mg/dL, not yet on dialysis, no access placed) presents with ten days of progressive fatigue, nausea, poor appetite, and generalized itching. For the past two days he has had sharp substernal chest pain that is worse lying back and better sitting forward. Three weeks ago he started taking naproxen twice daily for a gout flare, and he kept taking his lisinopril and furosemide even after he started vomiting this week. He is still urinating, but less than usual. No fever or recent viral illness. ECG shows sinus rhythm with no diffuse ST elevation or PR depression, unchanged from a year ago.",
+        vitals: { hr: "96", bp: "148/86", rr: "18", spo2: "97% RA", temp: "37.2°C" },
+        exam: "Tired but alert and oriented; no asterixis. Excoriations on both forearms. A scratchy, three-component friction rub is heard at the left lower sternal border, loudest when he leans forward. JVP about 8 cm H₂O, not elevated. Pulsus paradoxus 6 mmHg. Lungs clear. Trace ankle edema.",
+        labs: [
+          { name: "Creatinine", value: "7.6", unit: "mg/dL (baseline 2.8)", flag: "high" },
+          { name: "BUN", value: "142", unit: "mg/dL", flag: "high" },
+          { name: "Potassium", value: "5.6", unit: "mEq/L", flag: "high" },
+          { name: "Bicarbonate", value: "15", unit: "mEq/L", flag: "low" },
+          { name: "Phosphorus", value: "7.1", unit: "mg/dL", flag: "high" },
+          { name: "Hemoglobin", value: "9.4", unit: "g/dL", flag: "low" }
+        ],
+        findings: {
+          cardiac: {
+            pslax: { normal: false, gif: "assets/gifs/aki3-uremic-pericardial-effusion/pslax.mp4", label: "Pericardial effusion",
+              interpretation: "An anechoic (black) pericardial effusion is present. To confirm the fluid is pericardial and not pleural, find the descending thoracic aorta behind the left atrium: pericardial fluid tracks anterior to it, while a left pleural effusion stays posterior to it. In a patient with advanced kidney failure, a positional chest pain, and a friction rub, an effusion points to uremic pericarditis. Note that his ECG lacks the diffuse ST elevation and PR depression of viral pericarditis. That is common in uremic pericarditis, so a \"normal\" ECG should not talk you out of the diagnosis." },
+            psax: { normal: false, gif: "assets/gifs/aki3-uremic-pericardial-effusion/psax.mp4", label: "Pericardial effusion in short axis",
+              interpretation: "The effusion is seen again in short axis. Seeing it in a second, orthogonal window helps separate a true effusion from an epicardial fat pad, which is usually anterior only, slightly echogenic, and moves with the heart. Measure the largest pocket in diastole and save the clip. Serial scans during treatment should show the effusion shrinking, and growth is a warning sign." },
+            apical4: { normal: true, gif: "assets/gifs/aki3-uremic-pericardial-effusion/apical4.mp4", label: "Normal four-chamber view",
+              interpretation: "Normal chamber sizes and systolic function, with no right atrial collapse in systole and no right ventricular collapse in diastole. Small-to-moderate effusions often layer posteriorly in a supine patient and are usually easier to see in the parasternal windows than here. This is the view for checking tamponade physiology, and none is present. That fits his normal blood pressure, non-elevated JVP, and normal pulsus." },
+            subcostal4: { normal: true, gif: "assets/gifs/common/subcostal4-normal.gif", label: "No right heart compression",
+              interpretation: "The right ventricle fills normally, with no diastolic collapse. It is worth getting comfortable with this window now, because it is the usual approach for pericardiocentesis if he later develops tamponade. Also used to obtain the IVC — see Abdomen tab." }
+          },
+          lung: {
+            anteriorRight: { normal: true, gif: "assets/gifs/common/anterior-lung-normal-2.gif", label: "Lung sliding present, A-lines",
+              interpretation: "A-line pattern with no B-lines, so there is no pulmonary edema. Volume overload that doesn't respond to diuretics is a separate dialysis indication, and he doesn't have it." },
+            anteriorLeft: { normal: true, gif: "assets/gifs/common/anterior-lung-normal-3.gif", label: "Lung sliding present, A-lines",
+              interpretation: "Symmetrically normal, no B-lines." },
+            posteriorRight: { normal: true, gif: "assets/gifs/common/plaps-normal-2.gif", label: "PLAPS point — no effusion",
+              interpretation: "No pleural effusion or consolidation. Uremia can inflame the pleura as well as the pericardium, so it is worth checking." },
+            posteriorLeft: { normal: true, gif: "assets/gifs/common/plaps-normal-1.gif", label: "PLAPS point — no effusion",
+              interpretation: "No left pleural effusion, which supports that the fluid around the heart on the parasternal views is pericardial, not pleural." }
+          },
+          abdomen: {
+            ruq: { normal: true, gif: "assets/gifs/aki3-uremic-pericardial-effusion/ruq-kidney-normal.mp4", label: "Right kidney — no hydronephrosis",
+              interpretation: "Normal-appearing right kidney with no dilation of the collecting system. Ruling out obstruction is the first job of renal POCUS in any AKI. Ultrasound can't tell the intrinsic causes apart, but a non-dilated system means a Foley or nephrostomy won't fix this." },
+            luq: { normal: true, gif: "assets/gifs/aki3-uremic-pericardial-effusion/luq-kidney-normal.mp4", label: "Left kidney — no hydronephrosis",
+              interpretation: "No hydronephrosis on the left either. With obstruction excluded on both sides, the history explains this AKI on CKD: an NSAID plus an ACE inhibitor plus a diuretic (the \"triple whammy\"), made worse by vomiting and poor intake." },
+            suprapubic: { normal: true, gif: "assets/gifs/aki3-uremic-pericardial-effusion/suprapubic-bladder-jets.mp4", label: "Normal bladder with ureteral jets",
+              interpretation: "The bladder is not distended, so there is no outlet obstruction. Color Doppler shows ureteral jets, which confirms that urine is reaching the bladder from the ureters." },
+            ivc: { normal: true, gif: "assets/gifs/common/ivc-normal-1.gif", label: "Normal caliber and collapse",
+              interpretation: "Normal IVC size and respiratory variation. A plethoric IVC is very sensitive for tamponade, so a normal IVC makes tamponade very unlikely right now. Putting it together: this is uremic pericarditis with a pericardial effusion but no tamponade, in a patient with severe AKI on CKD stage 4 from the triple whammy. Uremic pericarditis is an indication for urgent dialysis (the \"U\" in AEIOU: Acidosis, Electrolytes, Ingestions, Overload, Uremia with pericarditis, encephalopathy, or bleeding). Call nephrology for urgent hemodialysis through a temporary catheter, using little or no systemic heparin because of the risk of a hemorrhagic effusion. Stop the naproxen and hold the lisinopril and furosemide. The usual pericarditis drugs don't fit here: NSAIDs will worsen his kidney function, and colchicine needs caution in advanced kidney disease. Rescan the heart regularly. Fluid removal during dialysis lowers preload and can unmask tamponade, so if his blood pressure drops on dialysis, repeat the subcostal and apical views and the IVC. Tamponade, or an effusion that doesn't improve with intensive dialysis, needs pericardiocentesis." }
+          }
+        }
       }
     ],
 
@@ -1525,6 +1573,54 @@ const DATA = {
               interpretation: "No free fluid in the pelvis." },
             ivc: { normal: false, gif: "assets/gifs/hypo2-tension-pneumothorax/ivc.gif", label: "Plethoric, non-collapsing IVC — \"full tank, empty pump\"",
               interpretation: "The IVC is dilated and shows minimal respiratory collapse, despite the small, underfilled-appearing heart on cardiac views. This \"full tank but empty pump\" dissociation — a plethoric IVC with small hyperdynamic ventricles — is the signature RUSH exam pattern of obstructive shock, distinguishing it from the flat, collapsing IVC seen in hypovolemic shock (compare with the ruptured ectopic pregnancy case)." }
+          }
+        }
+      },
+      {
+        id: "hypo4",
+        title: "Left Shoulder Pain and Near-Syncope in a College Student",
+        teaser: "19M, two weeks after a mono diagnosis, sudden left upper abdominal and shoulder pain, now hypotensive.",
+        hpi: "A 19-year-old college student was diagnosed with infectious mononucleosis at student health two weeks ago (sore throat, fever, fatigue, positive heterophile antibody test) and was told to avoid sports. This afternoon, while carrying a heavy box up the stairs of his dorm, he felt a sudden sharp pain in his left upper abdomen that spread to the tip of his left shoulder. Over the next hour he became lightheaded and nearly fainted when he stood up. He denies any fall, blow to the abdomen, or other trauma. He takes no medications and no anticoagulants.",
+        vitals: { hr: "134", bp: "84/52", rr: "24", spo2: "98% RA", temp: "37.4°C" },
+        exam: "Pale, diaphoretic, and lying very still. Tender posterior cervical lymph nodes. Abdomen mildly distended, with left upper quadrant tenderness and voluntary guarding. Pressing on the left upper quadrant worsens his left shoulder pain (Kehr sign). Extremities cool with delayed capillary refill.",
+        labs: [
+          { name: "Hemoglobin", value: "9.1", unit: "g/dL", flag: "low" },
+          { name: "WBC", value: "13.8", unit: "K/µL (24% atypical lymphocytes)", flag: "high" },
+          { name: "Platelets", value: "118", unit: "K/µL", flag: "low" },
+          { name: "AST", value: "96", unit: "U/L", flag: "high" },
+          { name: "Lactate", value: "4.6", unit: "mmol/L", flag: "high" },
+          { name: "Type & screen", value: "O positive, crossmatch pending", unit: "", flag: "normal" }
+        ],
+        findings: {
+          cardiac: {
+            pslax: { normal: false, gif: "assets/gifs/hypo4-splenic-rupture/pslax.mp4", label: "Small, hyperdynamic LV",
+              interpretation: "The LV cavity is small and contracts vigorously, nearly closing in systole. This is the \"pump\" of the RUSH exam working hard with an empty tank: the pattern of hypovolemic or distributive shock, not cardiogenic shock. In a young man with no cardiac history, start looking for where the volume went." },
+            psax: { normal: true, gif: "assets/gifs/common/psax-normal.gif", label: "No RV dilation or septal flattening",
+              interpretation: "Round LV cross-section with no septal flattening and no RV dilation, which argues against a large PE as the cause of his shock." },
+            apical4: { normal: false, gif: "assets/gifs/hypo4-splenic-rupture/apical4.mp4", label: "Small, vigorously contracting chambers",
+              interpretation: "Both ventricles are small and hyperdynamic. The heart is underfilled, not failing." },
+            subcostal4: { normal: true, gif: "assets/gifs/common/subcostal4-normal.gif", label: "No pericardial effusion",
+              interpretation: "No pericardial effusion, so tamponade is not the cause of his hypotension. Also used to obtain the IVC — see Abdomen tab." }
+          },
+          lung: {
+            anteriorRight: { normal: true, gif: "assets/gifs/common/anterior-lung-normal-1.gif", label: "Lung sliding present, A-lines",
+              interpretation: "Lung sliding with A-lines: no pneumothorax and no pulmonary edema. Dry lungs mean he can safely take volume." },
+            anteriorLeft: { normal: true, gif: "assets/gifs/common/anterior-lung-normal-3.gif", label: "Lung sliding present, A-lines",
+              interpretation: "Normal on the left as well, so tension pneumothorax is excluded." },
+            posteriorRight: { normal: true, gif: "assets/gifs/common/plaps-normal-2.gif", label: "PLAPS point — no effusion",
+              interpretation: "No pleural effusion or hemothorax." },
+            posteriorLeft: { normal: true, gif: "assets/gifs/common/plaps-normal-1.gif", label: "PLAPS point — no effusion",
+              interpretation: "No left hemothorax. The bleeding is below the diaphragm." }
+          },
+          abdomen: {
+            ruq: { normal: false, gif: "assets/gifs/hypo4-splenic-rupture/ruq-free-fluid.mp4", label: "Free fluid in the right upper quadrant",
+              interpretation: "Anechoic free fluid is present in the right upper quadrant. His pain is on the left, but blood from the spleen often shows up on the right. The phrenicocolic ligament limits flow down the left paracolic gutter, and Morison's pouch is the most dependent upper abdominal space in a supine patient. So always scan both sides: a positive RUQ does not mean a liver source." },
+            luq: { normal: false, gif: "assets/gifs/hypo4-splenic-rupture/luq-free-fluid.mp4", label: "Subtle free fluid in the left upper quadrant",
+              interpretation: "A small amount of free fluid in the left upper quadrant that is easy to miss. In the LUQ, fluid tends to collect first in the space between the spleen and the diaphragm, not in the splenorenal recess. Fan through the whole spleen, including the diaphragm and the splenic tip, before calling the view negative. How much fluid you see around the spleen does not tell you how fast it is bleeding." },
+            suprapubic: { normal: false, gif: "assets/gifs/hypo4-splenic-rupture/suprapubic-free-fluid.mp4", label: "Free fluid in the pelvis",
+              interpretation: "Free fluid in the pelvis as well; in a man it collects in the rectovesical pouch behind the bladder. Free fluid in all three abdominal windows of a hypotensive patient means a large hemoperitoneum." },
+            ivc: { normal: false, gif: "assets/gifs/hypo4-splenic-rupture/ivc.mp4", label: "Small, collapsing IVC",
+              interpretation: "The IVC is small and collapses with respiration, consistent with low right atrial pressure from blood loss. Putting it together: an empty, hyperdynamic heart, a flat IVC, dry lungs, and free fluid in the RUQ, LUQ, and pelvis is hemorrhagic shock from hemoperitoneum. In a young man two weeks into infectious mononucleosis with LUQ pain and Kehr sign, that is splenic rupture, which often happens with little or no trauma. Management: two large-bore IVs, activate the massive transfusion protocol with balanced blood products, and limit crystalloid. Call surgery now: an unstable patient with a positive FAST goes to the operating room (usually splenectomy), not to CT. CT and non-operative management or angioembolization are options only if he stabilizes. The initial hemoglobin underestimates acute blood loss, because the blood hasn't had time to equilibrate. If he has a splenectomy, give the post-splenectomy vaccines (pneumococcal, meningococcal, and Hib). Prevention teaching for the rest of your mono patients: most splenic ruptures happen in the first few weeks of illness, and athletes should stay out of contact sports for at least 3–4 weeks from symptom onset. Repeat the FAST and IVC views to track his response to resuscitation." }
           }
         }
       }
