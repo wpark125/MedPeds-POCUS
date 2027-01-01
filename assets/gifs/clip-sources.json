@@ -12,5 +12,17 @@
   "assets/gifs/cp5-tamponade/subcostal4.mp4": "bank/CARDIAC/Cardiac - Tamponade - Subx.mp4",
   "assets/gifs/cp5-tamponade/ivc.mp4": "bank/IVC/IVC - plethoric 4.gif",
   "assets/gifs/cp5-tamponade/anterior-right.mp4": "bank/LUNG/Lungs - A-lines2.mp4",
-  "assets/gifs/cp5-tamponade/plaps-right.mp4": "bank/LUNG/Lungs - No Pleural Effusion (1).mp4"
+  "assets/gifs/cp5-tamponade/plaps-right.mp4": "bank/LUNG/Lungs - No Pleural Effusion (1).mp4",
+  "assets/gifs/aki3-uremic-pericardial-effusion/pslax.mp4": "bank/CARDIAC/Cardiac - Effusion - PSLAx.mp4",
+  "assets/gifs/aki3-uremic-pericardial-effusion/psax.mp4": "bank/CARDIAC/Cardiac - Effusion - PSSAx.mp4",
+  "assets/gifs/aki3-uremic-pericardial-effusion/apical4.mp4": "bank/CARDIAC/Cardiac - Normal - Apical 4 Chamber.mp4",
+  "assets/gifs/aki3-uremic-pericardial-effusion/ruq-kidney-normal.mp4": "bank/RENAL/Normal Kidney (right, transverse).gif",
+  "assets/gifs/aki3-uremic-pericardial-effusion/luq-kidney-normal.mp4": "bank/RENAL/LUQ+Kidney (normal).gif",
+  "assets/gifs/aki3-uremic-pericardial-effusion/suprapubic-bladder-jets.mp4": "bank/RENAL/Normal bladder with UVJ jets.gif",
+  "assets/gifs/hypo4-splenic-rupture/pslax.mp4": "bank/CARDIAC/PSLAX - hyperdynamic- hypovolemic.gif",
+  "assets/gifs/hypo4-splenic-rupture/apical4.mp4": "bank/CARDIAC/Apical 4 - Hyperdynamic - hypovolemic.gif",
+  "assets/gifs/hypo4-splenic-rupture/ruq-free-fluid.mp4": "bank/TRAUMA/FAST - RUQ - Positive.mp4",
+  "assets/gifs/hypo4-splenic-rupture/luq-free-fluid.mp4": "bank/TRAUMA/LUQ - FAST Positive (subtle).gif",
+  "assets/gifs/hypo4-splenic-rupture/suprapubic-free-fluid.mp4": "bank/TRAUMA/Pelvic - FAST Positive.gif",
+  "assets/gifs/hypo4-splenic-rupture/ivc.mp4": "bank/IVC/IVC - hypovolemic 1.gif"
 }
